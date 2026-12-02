@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T05:02:48+00:00",
+  "generated_utc": "2026-12-02T06:11:10+00:00",
   "through": "2026-12-02",
   "model": "lightgbm_conformal",
   "window_days": 28,
