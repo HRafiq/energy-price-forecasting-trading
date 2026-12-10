@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-09T23:43:28+00:00",
-  "through": "2026-12-09",
+  "generated_utc": "2026-12-10T14:27:38+00:00",
+  "through": "2026-12-10",
   "model": "lightgbm_conformal",
   "window_days": 28,
   "thresholds": {
@@ -15,9 +15,9 @@
   "warming_up": false,
   "status": "in alert",
   "latest": {
-    "day": "2026-12-09",
-    "rolling_coverage_90": 0.7886904761904762,
-    "rolling_pinball_ratio": 3.3128253048409584,
+    "day": "2026-12-10",
+    "rolling_coverage_90": 0.7659970238095238,
+    "rolling_pinball_ratio": 3.427197523098902,
     "coverage_alert": false,
     "pinball_alert": true
   },
@@ -41,18 +41,9 @@
   ],
   "incidents": [
     "e531df8548f56396",
-    "abdddf9e1de609ce"
+    "ab3f3c02ac7c20d1"
   ],
   "series": [
-    {
-      "day": "2026-10-14",
-      "coverage_90": 0.59375,
-      "pinball": 12.549966982139487,
-      "rolling_coverage_90": null,
-      "rolling_pinball_ratio": null,
-      "coverage_alert": false,
-      "pinball_alert": false
-    },
     {
       "day": "2026-10-15",
       "coverage_90": 1.0,
@@ -291,10 +282,10 @@
       "day": "2026-11-10",
       "coverage_90": 0.6770833333333334,
       "pinball": 13.10843633295409,
-      "rolling_coverage_90": 0.7730312035661219,
-      "rolling_pinball_ratio": 2.0718567996051105,
+      "rolling_coverage_90": null,
+      "rolling_pinball_ratio": null,
       "coverage_alert": false,
-      "pinball_alert": true
+      "pinball_alert": false
     },
     {
       "day": "2026-11-11",
@@ -427,7 +418,7 @@
       "coverage_90": 1.0,
       "pinball": 4.719882003235717,
       "rolling_coverage_90": 0.7570684523809523,
-      "rolling_pinball_ratio": 2.3180658697017074,
+      "rolling_pinball_ratio": 2.318065869701708,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -436,7 +427,7 @@
       "coverage_90": 1.0,
       "pinball": 5.186306358233488,
       "rolling_coverage_90": 0.7864583333333334,
-      "rolling_pinball_ratio": 2.097296211969757,
+      "rolling_pinball_ratio": 2.0972962119697565,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -445,7 +436,7 @@
       "coverage_90": 0.9791666666666666,
       "pinball": 6.420011360130406,
       "rolling_coverage_90": 0.7912946428571429,
-      "rolling_pinball_ratio": 2.082843820590955,
+      "rolling_pinball_ratio": 2.0828438205909556,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -454,7 +445,7 @@
       "coverage_90": 0.9791666666666666,
       "pinball": 5.645654602297262,
       "rolling_coverage_90": 0.8087797619047619,
-      "rolling_pinball_ratio": 2.0271573862720302,
+      "rolling_pinball_ratio": 2.02715738627203,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -490,7 +481,7 @@
       "coverage_90": 1.0,
       "pinball": 5.042955024598643,
       "rolling_coverage_90": 0.7935267857142857,
-      "rolling_pinball_ratio": 3.1376321726535523,
+      "rolling_pinball_ratio": 3.1376321726535528,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -499,7 +490,7 @@
       "coverage_90": 0.7083333333333334,
       "pinball": 25.05060091569716,
       "rolling_coverage_90": 0.7935267857142857,
-      "rolling_pinball_ratio": 3.2398004475740416,
+      "rolling_pinball_ratio": 3.239800447574041,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -517,7 +508,16 @@
       "coverage_90": 0.3854166666666667,
       "pinball": 25.53131259072853,
       "rolling_coverage_90": 0.7886904761904762,
-      "rolling_pinball_ratio": 3.3128253048409584,
+      "rolling_pinball_ratio": 3.312825304840959,
+      "coverage_alert": false,
+      "pinball_alert": true
+    },
+    {
+      "day": "2026-12-10",
+      "coverage_90": 0.3645833333333333,
+      "pinball": 21.415138346275352,
+      "rolling_coverage_90": 0.7659970238095238,
+      "rolling_pinball_ratio": 3.427197523098902,
       "coverage_alert": false,
       "pinball_alert": true
     }
