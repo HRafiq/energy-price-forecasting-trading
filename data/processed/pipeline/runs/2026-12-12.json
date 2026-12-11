@@ -1,0 +1,68 @@
+{
+  "target_day": "2026-12-12",
+  "kind": "live",
+  "issued_utc": "2026-12-11T15:01:20+00:00",
+  "gate_utc": "2026-12-11T11:00:00+00:00",
+  "on_time": false,
+  "minutes_before_gate": -241.34,
+  "step": "production",
+  "model": "lightgbm_conformal",
+  "model_version": "4",
+  "readiness": {
+    "target_day": "2026-12-12",
+    "checked_utc": "2026-12-11T15:01:18+00:00",
+    "ready": true,
+    "missing": [],
+    "feeds": [
+      {
+        "name": "prices",
+        "ready": true,
+        "expected": 96,
+        "present": 96,
+        "detail": "prices for 2026-12-11: 96 of 96 periods"
+      },
+      {
+        "name": "load_forecast",
+        "ready": true,
+        "expected": 96,
+        "present": 96,
+        "detail": "load forecast for 2026-12-12: 96 of 96 periods"
+      },
+      {
+        "name": "weather",
+        "ready": true,
+        "expected": 96,
+        "present": 96,
+        "detail": "weather for 2026-12-12: 96 of 96 periods"
+      },
+      {
+        "name": "fuels",
+        "ready": true,
+        "expected": 1,
+        "present": 1,
+        "detail": "fuels: last settlement 2026-12-11, 1 days before delivery"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "step": "production",
+      "used": true,
+      "detail": "forecast issued",
+      "seconds": 0.759
+    }
+  ],
+  "planned_value_eur": 188.39,
+  "solve_seconds": 0.02,
+  "incidents": [
+    "4f4c52e56c0892ba"
+  ],
+  "registry": "model version 4",
+  "refit": {
+    "status": "not_due",
+    "detail": "version 4 forecasts from 2026-12-09; the next refit is due for delivery day 2027-01-06",
+    "previous_version": "4",
+    "served_version": "4",
+    "seconds": 0.0
+  }
+}
