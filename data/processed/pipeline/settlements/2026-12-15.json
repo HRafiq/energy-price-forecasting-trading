@@ -1,0 +1,14 @@
+{
+  "target_day": "2026-12-15",
+  "step": "production",
+  "model": "lightgbm_conformal",
+  "strategy": "median_forecast",
+  "planned_value_eur": 193.79,
+  "revenue_eur": 59.08,
+  "degradation_eur": 30.36,
+  "pnl_eur": 28.72,
+  "charged_mwh": 4.2164,
+  "discharged_mwh": 3.7947,
+  "cycles": 2.0,
+  "settled_utc": "2026-12-15T02:38:28+00:00"
+}
