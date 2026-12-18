@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-17T09:09:53+00:00",
-  "through": "2026-12-17",
+  "generated_utc": "2026-12-18T05:19:10+00:00",
+  "through": "2026-12-18",
   "model": "lightgbm_conformal",
   "window_days": 28,
   "thresholds": {
@@ -15,9 +15,9 @@
   "warming_up": false,
   "status": "in alert",
   "latest": {
-    "day": "2026-12-17",
-    "rolling_coverage_90": 0.7686011904761905,
-    "rolling_pinball_ratio": 3.37674998258755,
+    "day": "2026-12-18",
+    "rolling_coverage_90": 0.7570684523809523,
+    "rolling_pinball_ratio": 3.4341463658210722,
     "coverage_alert": false,
     "pinball_alert": true
   },
@@ -40,19 +40,10 @@
     }
   ],
   "incidents": [
-    "df08d2b7f2a05d4e",
-    "9a6194b415a10ab4"
+    "c2298bd6a8b96bd5",
+    "30b212ea2099b39a"
   ],
   "series": [
-    {
-      "day": "2026-10-22",
-      "coverage_90": 0.84375,
-      "pinball": 9.517732448960745,
-      "rolling_coverage_90": null,
-      "rolling_pinball_ratio": null,
-      "coverage_alert": false,
-      "pinball_alert": false
-    },
     {
       "day": "2026-10-23",
       "coverage_90": 0.75,
@@ -291,10 +282,10 @@
       "day": "2026-11-18",
       "coverage_90": 0.8854166666666666,
       "pinball": 8.71943066609415,
-      "rolling_coverage_90": 0.7243684992570579,
-      "rolling_pinball_ratio": 2.38665166096873,
-      "coverage_alert": true,
-      "pinball_alert": true
+      "rolling_coverage_90": null,
+      "rolling_pinball_ratio": null,
+      "coverage_alert": false,
+      "pinball_alert": false
     },
     {
       "day": "2026-11-19",
@@ -355,7 +346,7 @@
       "coverage_90": 1.0,
       "pinball": 4.719882003235717,
       "rolling_coverage_90": 0.7570684523809523,
-      "rolling_pinball_ratio": 2.318065869701708,
+      "rolling_pinball_ratio": 2.3180658697017074,
       "coverage_alert": false,
       "pinball_alert": true
     },
@@ -518,6 +509,15 @@
       "pinball": 9.904997647158309,
       "rolling_coverage_90": 0.7686011904761905,
       "rolling_pinball_ratio": 3.37674998258755,
+      "coverage_alert": false,
+      "pinball_alert": true
+    },
+    {
+      "day": "2026-12-18",
+      "coverage_90": 0.65625,
+      "pinball": 13.34488408325826,
+      "rolling_coverage_90": 0.7570684523809523,
+      "rolling_pinball_ratio": 3.4341463658210722,
       "coverage_alert": false,
       "pinball_alert": true
     }
