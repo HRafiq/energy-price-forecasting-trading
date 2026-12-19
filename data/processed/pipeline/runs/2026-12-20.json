@@ -1,0 +1,82 @@
+{
+  "target_day": "2026-12-20",
+  "kind": "live",
+  "issued_utc": "2026-12-19T10:15:40+00:00",
+  "gate_utc": "2026-12-19T11:00:00+00:00",
+  "on_time": true,
+  "minutes_before_gate": 44.32,
+  "step": "seasonal_naive",
+  "model": "seasonal_naive_previous_week",
+  "model_version": null,
+  "readiness": {
+    "target_day": "2026-12-20",
+    "checked_utc": "2026-12-19T10:15:39+00:00",
+    "ready": false,
+    "missing": [
+      "prices"
+    ],
+    "feeds": [
+      {
+        "name": "prices",
+        "ready": false,
+        "expected": 96,
+        "present": 0,
+        "detail": "prices for 2026-12-19: 0 of 96 periods, 96 missing"
+      },
+      {
+        "name": "load_forecast",
+        "ready": true,
+        "expected": 96,
+        "present": 96,
+        "detail": "load forecast for 2026-12-20: 96 of 96 periods"
+      },
+      {
+        "name": "weather",
+        "ready": true,
+        "expected": 96,
+        "present": 96,
+        "detail": "weather for 2026-12-20: 96 of 96 periods"
+      },
+      {
+        "name": "fuels",
+        "ready": true,
+        "expected": 1,
+        "present": 1,
+        "detail": "fuels: last settlement 2026-12-19, 1 days before delivery"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "step": "production",
+      "used": false,
+      "detail": "skipped, waiting on prices",
+      "seconds": 0.0
+    },
+    {
+      "step": "no_weather",
+      "used": false,
+      "detail": "skipped, waiting on prices",
+      "seconds": 0.0
+    },
+    {
+      "step": "seasonal_naive",
+      "used": true,
+      "detail": "forecast issued",
+      "seconds": 0.188
+    }
+  ],
+  "planned_value_eur": 148.83,
+  "solve_seconds": 0.016,
+  "incidents": [
+    "a5dce3e1fba96fe9"
+  ],
+  "registry": "model version 4",
+  "refit": {
+    "status": "not_due",
+    "detail": "version 4 forecasts from 2026-12-09; the next refit is due for delivery day 2027-01-06",
+    "previous_version": "4",
+    "served_version": "4",
+    "seconds": 0.0
+  }
+}
